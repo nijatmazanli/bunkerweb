@@ -1,0 +1,9 @@
+{
+  "name": "bunkerweb-graph-metrics",
+  "version": "1.0.0",
+  "description": "BunkerWeb plugin to collect HTTP traffic and security metrics, store in Redis, and expose via REST + optional UI.",
+  "entry": "plugin.py",
+  "author": "Your Name <you@example.com>",
+  "license": "MIT",
+  "repository": "https://github.com/<user>/bunkerweb-graph-metrics"
+}

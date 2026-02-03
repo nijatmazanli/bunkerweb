@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; background: #f7f7f7; color: #222; }
+.container { max-width: 900px; margin: 24px auto; background: white; padding: 16px; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.08);}
+h1 { margin-top: 0; }
+section { margin-bottom: 20px; }
+#topIps { width: 100%; border-collapse: collapse; }
+#topIps th, #topIps td { border: 1px solid #ddd; padding: 8px; }
+#topIps th { background: #f0f0f0; }

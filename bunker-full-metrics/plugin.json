@@ -1,0 +1,8 @@
+{
+  "name": "bunkerweb-full-metrics",
+  "version": "1.0.0",
+  "description": "BunkerWeb plugin that aggregates traffic, ModSecurity and CrowdSec metrics into Redis and exposes them via a REST API + UI.",
+  "entry": "plugin.py",
+  "author": "BunkerWeb Contributors",
+  "license": "MIT"
+}

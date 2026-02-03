@@ -1,0 +1,6 @@
+Flask>=2.0
+redis>=4.0
+# parsers and utilities
+python-dateutil>=2.8
+# Optional: for CrowdSec API interactions
+requests>=2.0
